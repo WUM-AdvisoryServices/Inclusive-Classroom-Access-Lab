@@ -1,0 +1,5 @@
+measure,stage_or_status,numerator,denominator,percentage,notes
+Classroom participation,Baseline,21,38,55.3,Two fictional classrooms
+Classroom participation,Endline,28,37,75.7,Two fictional classrooms
+Eligible teacher-adaptation pairs,Confirmed continued or modified,4,6,66.7,One stopped and one unknown
+Eligible teacher-adaptation pairs,Unknown,1,6,16.7,Included in the main denominator
