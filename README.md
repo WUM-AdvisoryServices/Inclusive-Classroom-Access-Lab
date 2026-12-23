@@ -29,3 +29,10 @@ School heads, primary teachers, special education specialists, school management
 5. Check continued use 30 days after active coaching ends. Record which practices continued, were adapted or stopped, and why.
 
 The toolkit supports classroom observation and adaptation. Qualified specialists and school procedures govern individual assessments, accommodations and referrals. Use blank templates or synthetic data in public contributions. Keep actual pupil and family records in approved restricted storage.
+
+## Short training videos
+
+- [Observe Classroom Participation](Videos/observe-classroom-participation.mp4?raw=true) (36 seconds) shows how to observe one lesson task, count distinct participants, and describe an access barrier.
+- [Test a Low-Cost Teaching Adaptation](Videos/test-a-low-cost-adaptation.mp4?raw=true) (36 seconds) demonstrates clearer instructions, different ways for pupils to respond, and a 30-day check for continued use.
+
+Both clips are silent, with instructions on screen. [Read both transcripts](Videos/README.md).
