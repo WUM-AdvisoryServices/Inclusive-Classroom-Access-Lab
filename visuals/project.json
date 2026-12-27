@@ -1,0 +1,56 @@
+{
+  "project": "Inclusive Classroom Access Lab",
+  "audience": "Primary classroom teams supporting pupil participation",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "Dates and local priority months await confirmation in the published planning material.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    4
+  ],
+  "demographics": {
+    "source": "README.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target groups",
+        "categories": [
+          {
+            "label": "Primary teachers",
+            "percent": null
+          },
+          {
+            "label": "Pupils facing classroom participation barriers",
+            "percent": null
+          },
+          {
+            "label": "Special education specialist",
+            "percent": null
+          },
+          {
+            "label": "School heads and management committees",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Planned setting",
+        "categories": [
+          {
+            "label": "Two proposed primary schools",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}

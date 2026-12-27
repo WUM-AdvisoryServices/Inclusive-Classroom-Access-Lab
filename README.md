@@ -36,3 +36,14 @@ The toolkit supports classroom observation and adaptation. Qualified specialists
 - [Test a Low-Cost Teaching Adaptation](Videos/test-a-low-cost-adaptation.mp4?raw=true) (36 seconds) demonstrates clearer instructions, different ways for pupils to respond, and a 30-day check for continued use.
 
 Both clips are silent, with instructions on screen. [Read both transcripts](Videos/README.md).
+
+## Project relevancy and target population
+
+[![Planning relevancy](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FInclusive-Classroom-Access-Lab%2Fmain%2Fvisuals%2Fgenerated%2Frelevancy.json)](visuals/generated/assessment.md)
+[![Planned SDG alignment](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FInclusive-Classroom-Access-Lab%2Fmain%2Fvisuals%2Fgenerated%2Fsdg.json)](visuals/project.json)
+
+![Planned target population by group. Planning categories and sources are in the demographic table.](visuals/generated/demographics.svg)
+
+[Demographic table and source](visuals/generated/demographics.md) · [Scoring and update guide](VISUALIZATION.md)
+
+Target groups and settings are planning assumptions pending field validation.
